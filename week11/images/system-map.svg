@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1120" width="2000" height="1120" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>Plant Mood, mapped: where each part runs</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 20 20" refX="18" refY="10" markerWidth="14" markerHeight="14" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L18 10 L2 18" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .col { fill: #f9f7f2; stroke: #ddd8cc; stroke-width: 3; }
+      .h { font-size: 38px; font-weight: 800; fill: #1a1a1a; }
+      .sub { font-size: 24px; fill: #6b6b6b; }
+      .pill { fill: #ffffff; stroke: #1a1a1a; stroke-width: 4; }
+      .dash { fill: #ffffff; stroke: #1a1a1a; stroke-width: 4; stroke-dasharray: 18 12; }
+      .t { font-size: 28px; font-weight: 700; fill: #1a1a1a; }
+      .a { fill: none; stroke: #1a1a1a; stroke-width: 3.5; }
+      .ad { fill: none; stroke: #1a1a1a; stroke-width: 3.5; stroke-dasharray: 12 9; }
+      .cap { font-size: 21px; fill: #6b6b6b; }
+      .key { font-size: 23px; font-weight: 700; fill: #b5361f; }
+    </style>
+  </defs>
+
+  <rect width="2000" height="1120" fill="#f9f7f2"/>
+
+  <!-- Title -->
+  <text x="72" y="118" font-size="76" font-weight="800" fill="#1a1a1a">Plant Mood, mapped</text>
+  <text x="76" y="166" class="sub">Week 12 draft v5 · press water, an LLM writes the plant's line, a TTS voice speaks it</text>
+
+  <!-- Columns -->
+  <rect class="col" x="105" y="200" width="338" height="800"/>
+  <rect class="col" x="471" y="200" width="466" height="800"/>
+  <rect class="col" x="965" y="200" width="466" height="800"/>
+  <rect class="col" x="1460" y="200" width="424" height="800"/>
+
+  <text x="127" y="258" class="h">Person</text>
+  <text x="127" y="296" class="sub">in and out</text>
+  <text x="493" y="258" class="h">Browser</text>
+  <text x="493" y="296" class="sub">what they see and press</text>
+  <text x="987" y="258" class="h">Python</text>
+  <text x="987" y="296" class="sub">a small local server</text>
+  <text x="1482" y="258" class="h">LM Studio</text>
+  <text x="1482" y="296" class="sub">same laptop, while used</text>
+
+  <!-- ===== Person ===== -->
+  <rect class="pill" x="125" y="335" width="298" height="80" rx="40"/>
+  <text x="155" y="385" class="t">reads the guide</text>
+
+  <rect class="pill" x="125" y="470" width="298" height="80" rx="40"/>
+  <text x="155" y="520" class="t">presses a button</text>
+
+  <rect class="pill" x="125" y="885" width="298" height="80" rx="40"/>
+  <text x="155" y="935" class="t">hears the line</text>
+
+  <!-- ===== Browser ===== -->
+  <rect class="pill" x="505" y="335" width="398" height="80" rx="40"/>
+  <text x="535" y="385" class="t">guide + plant visual</text>
+
+  <rect class="pill" x="505" y="470" width="398" height="80" rx="40"/>
+  <text x="535" y="520" class="t">water / next day</text>
+  <text x="535" y="580" class="cap">two buttons</text>
+
+  <!-- ===== Python ===== -->
+  <rect class="dash" x="1000" y="335" width="398" height="80" rx="40"/>
+  <text x="1030" y="385" class="t">keeps a history</text>
+  <text x="1260" y="385" class="cap">stage 3</text>
+
+  <rect class="pill" x="1000" y="470" width="398" height="80" rx="40"/>
+  <text x="1030" y="520" class="t">moisture → state</text>
+  <text x="1000" y="578" class="cap">simulated · 49% / 83%</text>
+
+  <rect class="pill" x="1000" y="600" width="330" height="80" rx="40"/>
+  <text x="1030" y="650" class="t">checks the line</text>
+  <text x="1000" y="708" class="cap">fail or no reply in 5 s</text>
+  <text x="1000" y="732" class="cap">→ my fallback line</text>
+
+  <text x="1000" y="768" class="key">key interaction</text>
+  <rect class="pill" x="1000" y="778" width="330" height="80" rx="40"/>
+  <text x="1030" y="828" class="t">plant's line</text>
+  <path d="M1290 800 L1296.5 814 L1312 815.5 L1300.5 826 L1303.5 841 L1290 833.5 L1276.5 841 L1279.5 826 L1268 815.5 L1283.5 814 Z" fill="#b5361f"/>
+
+  <rect class="pill" x="1000" y="885" width="398" height="80" rx="40"/>
+  <text x="1030" y="935" class="t">speaks it</text>
+  <text x="1170" y="935" class="cap">say → Chatterbox</text>
+
+  <!-- ===== LM Studio ===== -->
+  <rect class="pill" x="1495" y="470" width="358" height="80" rx="40"/>
+  <text x="1528" y="520" class="t">local model</text>
+  <text x="1560" y="586" class="cap">Qwen2.5-1.5B-Instruct</text>
+  <text x="1560" y="614" class="cap">rules prompt, one sentence</text>
+
+  <!-- ===== Arrows ===== -->
+  <!-- browser guide -> person -->
+  <line class="a" x1="505" y1="375" x2="425" y2="375" marker-end="url(#arrow)"/>
+  <!-- person -> buttons -->
+  <line class="a" x1="423" y1="510" x2="503" y2="510" marker-end="url(#arrow)"/>
+  <!-- buttons -> python -->
+  <line class="a" x1="903" y1="510" x2="998" y2="510" marker-end="url(#arrow)"/>
+  <!-- python state -> browser visual -->
+  <path class="a" d="M1000 492 C 955 492, 960 375, 905 375" marker-end="url(#arrow)"/>
+  <text x="938" y="438" class="cap" text-anchor="end">state</text>
+  <!-- state -> model -->
+  <line class="a" x1="1398" y1="510" x2="1493" y2="510" marker-end="url(#arrow)"/>
+  <text x="1446" y="436" class="cap" text-anchor="middle">facts,</text>
+  <text x="1446" y="460" class="cap" text-anchor="middle">on change</text>
+  <!-- state -> history, history -> model (stage 3) -->
+  <line class="ad" x1="1150" y1="470" x2="1150" y2="417" marker-end="url(#arrow)"/>
+  <path class="ad" d="M1398 375 C 1500 375, 1560 410, 1585 466" marker-end="url(#arrow)"/>
+  <text x="1410" y="360" class="cap">+ days without water</text>
+  <!-- model -> check -->
+  <path class="a" d="M1530 548 C 1490 600, 1420 640, 1332 640" marker-end="url(#arrow)"/>
+  <!-- check -> line -> speaks -->
+  <line class="a" x1="1260" y1="680" x2="1260" y2="776" marker-end="url(#arrow)"/>
+  <line class="a" x1="1260" y1="858" x2="1260" y2="883" marker-end="url(#arrow)"/>
+  <!-- speaks -> person -->
+  <line class="a" x1="1000" y1="925" x2="425" y2="925" marker-end="url(#arrow)"/>
+
+  <!-- Legend -->
+  <text x="105" y="1050" class="cap">★ key interaction   ·   dashed = stage 3, planned   ·   moisture is simulated; the real sensor is in my Physical Computing project</text>
+  <text x="105" y="1082" class="cap">Everything runs on my laptop while someone uses it   ·   no cloud service, no API key, no camera, no microphone</text>
+</svg>
